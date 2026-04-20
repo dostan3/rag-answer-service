@@ -1,0 +1,18 @@
+{
+  "name": "rag-answer-service",
+  "version": "1.0.0",
+  "description": "A small, testable RAG-style answer service built in TypeScript.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "tsx": "^4.7.1",
+    "typescript": "^5.4.2",
+    "vitest": "^1.4.0"
+  }
+}

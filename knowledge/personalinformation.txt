@@ -1,0 +1,5 @@
+Timothy Listam is a Sweden-based fullstack and AI developer.
+He has experience building production-oriented systems using LLMs, RAG pipelines, backend APIs, and Docker-based infrastructure.
+He has worked on AI systems in healthcare, automation, and internal deployment tooling.
+He is fluent in Swedish and English.
+He is awesome at fishing!
